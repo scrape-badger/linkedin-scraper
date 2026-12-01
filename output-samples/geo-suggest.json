@@ -1,0 +1,56 @@
+{
+  "query": "Microsoft",
+  "type": "company",
+  "suggestions": [
+    {
+      "id": "1035",
+      "display_name": "Microsoft",
+      "type": "COMPANY"
+    },
+    {
+      "id": "18201534",
+      "display_name": "Microsoft AI",
+      "type": "COMPANY"
+    },
+    {
+      "id": "29053421",
+      "display_name": "Microsoft India",
+      "type": "COMPANY"
+    },
+    {
+      "id": "110777427",
+      "display_name": "Microsoft",
+      "type": "COMPANY"
+    },
+    {
+      "id": "19043535",
+      "display_name": "Microsoft for Startups",
+      "type": "COMPANY"
+    },
+    {
+      "id": "95716738",
+      "display_name": "Microsoft Intune",
+      "type": "COMPANY"
+    },
+    {
+      "id": "102462081",
+      "display_name": "Microsoft  Student Ambassador",
+      "type": "COMPANY"
+    },
+    {
+      "id": "82825689",
+      "display_name": "Microsoft Power Platform Community",
+      "type": "COMPANY"
+    },
+    {
+      "id": "80041916",
+      "display_name": "Microsoft Dynamics 365 Community",
+      "type": "COMPANY"
+    },
+    {
+      "id": "91571669",
+      "display_name": "Microsoft Dynamics 365 Business Central",
+      "type": "COMPANY"
+    }
+  ]
+}

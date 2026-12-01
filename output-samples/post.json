@@ -1,0 +1,84 @@
+{
+  "post_id": "google_meet-gemini-4-neon-bringing-frontier-level-activity-7528938346799161344-MtsX",
+  "url": "https://www.linkedin.com/posts/google_meet-gemini-4-neon-bringing-frontier-level-activity-7528938346799161344-MtsX",
+  "type": "social",
+  "author_name": "Google",
+  "author_url": "https://www.linkedin.com/company/google",
+  "title": "Meet Gemini 4 Neon, bringing frontier-level intelligence with fast end-to-end task completion.",
+  "text": "Meet Gemini 4 Neon, bringing frontier-level intelligence with fast end-to-end task completion.\n\nWhile Carbon tackles your hardest, long-horizon projects, Neon is built for the complex coding, analysis, and enterprise work teams run every day. It scores 61 on the Artificial Analysis Intelligence Index at xhigh and has roughly 50% to 80% lower cost per task than top competing frontier models on the Vals Index and Agent Arena.\n\nHere's what that looks like:\n\n📊 Stronger enterprise deliverables: Synthesizes spreadsheets, PDFs, charts, audio, and video across a 1M-token context window, ranking #1 on the Vals Legal Research Bench and Tax Agent Bench (#2 overall on the Vals Index).\n\n💻 Production-ready coding: \"Handles multi-file debugging and refactoring across repositories with targeted, surgical edits, ranking #1 on the Artificial Analysis Coding Agent Index.\n\n🤝 More dependable agents: Sustains long, tool-heavy workflows end to end, ranks #2 on steerability on Agent Arena, and records our lowest fabrication rate yet in internal Google Antigravity testing.\n\n🎛️ Control over cost and depth: Four thinking levels let teams tune intelligence and token spend to each workload, priced at $3/$15 per 1M input/output tokens ($0.15 cached).\n\nRolling out starting today via the API in Google AI Studio and Android Studio, in Gemini for business, for paid Google AI Pro and Ultra subscribers in Google Antigravity, and for Pro and Ultra subscribers in the Gemini app.\n\nLearn more → https://goo.gle/3WUXb9A",
+  "published_at": "2026-11-18T21:53:02.786Z",
+  "like_count": 6076,
+  "comment_count": 252,
+  "comments": [
+    {
+      "author": "Seth Miller",
+      "author_url": null,
+      "text": "Four thinking levels is the part I'd watch. The model choice is turning into a per-task routing decision: cheap and fast for the daily work, deeper thinking only where a wrong answer costs real time or money.\nThe teams that win won't be the ones with the smartest model. They'll be the ones that know which tasks deserve xhigh, and that check the output before it ships.",
+      "published_at": "2026-11-18T23:37:24.317Z",
+      "like_count": 18
+    },
+    {
+      "author": "Michał Piszczek",
+      "author_url": null,
+      "text": "Neon puts a price on thinking twice. Where would you pay for xhigh because you can’t afford to do the work twice?\nMy take → https://lnkd.in/p/eTgGPAGT",
+      "published_at": "2026-11-18T22:03:09.406Z",
+      "like_count": 24
+    },
+    {
+      "author": "Toni Berraquero Pérez",
+      "author_url": null,
+      "text": "Me interesa comparar el coste de resolver una incidencia completa, incluyendo pruebas y correcciones. El precio por token cuenta, pero no siempre refleja el coste final.",
+      "published_at": "2026-11-19T00:07:12.747Z",
+      "like_count": 5
+    },
+    {
+      "author": "Florent Pelissier",
+      "author_url": null,
+      "text": "🔥🔥🔥",
+      "published_at": "2026-11-18T21:55:44.331Z",
+      "like_count": 9
+    },
+    {
+      "author": "Aissa Mohammedi",
+      "author_url": null,
+      "text": "",
+      "published_at": "2026-11-18T23:19:15.218Z",
+      "like_count": 5
+    },
+    {
+      "author": "Jorai Laurenceo",
+      "author_url": null,
+      "text": "Teams will forgive a slower model long before they forgive one that makes things up.\n⠀\nGemini 4 Neon pairing speed with its lowest fabrication rate yet is the part that matters.",
+      "published_at": "2026-11-18T21:55:04.320Z",
+      "like_count": 14
+    },
+    {
+      "author": "Michael Kim",
+      "author_url": null,
+      "text": "Ahem... Does anyone else think that steerability may perhaps in my humble opinion, deserve a little more attention here. \n\nEveryday work has a habit of changing halfway through: the client revises a requirement, someone uploads a newer spreadsheet, or “all customers” suddenly becomes “only the pilot group.”\n\nAn agent can acknowledge that correction beautifully and still finish the original plan. Very polite. Very expensive. LOL.\n\nGoogle’s reported progress makes a useful test possible: change one important constraint halfway through a real workflow, then inspect the resulting files and actions. \n\nDid the correction reach every affected artifact? Did the agent preserve work that was still valid? Did it identify anything already sent or changed that now needs human attention?\n\nThat could reveal costs a clean start-to-finish benchmark misses. \n\nRestarting a long task, checking every output and repairing side effects can consume the savings from a cheaper model.\n\nAnyone testing this with their own workflows yet? \n\nA model that can change direction without losing the thread would make delegation much less of a babysitting exercise.",
+      "published_at": "2026-11-18T23:49:15.006Z",
+      "like_count": 7
+    },
+    {
+      "author": "Raiyan Ahmed",
+      "author_url": null,
+      "text": "Can it play Doom? These models are all well and good. But practically these scoring mechanisms don’t have material relevance to ordinary people. How much better is a 62 vs a 55/56? How does it compare to a team of developers. Maybe use different terminology like this is as performant as 3 principal solutions engineers, 1 architect, 8 full stacks and a seasoned PM. 😂",
+      "published_at": "2026-11-19T00:01:40.423Z",
+      "like_count": 3
+    },
+    {
+      "author": "Abdul Ali T P",
+      "author_url": null,
+      "text": "As a founder, reliability matters more to me than raw benchmark scores. A lower fabrication rate and stronger long-running agent workflows are what make AI usable in real business processes",
+      "published_at": "2026-11-19T01:40:51.596Z",
+      "like_count": 4
+    },
+    {
+      "author": "Lara Noble",
+      "author_url": null,
+      "text": "What stands out to me is the shift from AI that simply generates answers to AI that can reliably complete complex workflows. The real business value will come from how well these capabilities translate into productivity gains and lower operating costs. I also think reliability and human oversight will be just as important as raw model performance when companies begin adopting these tools at scale.",
+      "published_at": "2026-11-19T02:28:40.167Z",
+      "like_count": 4
+    }
+  ]
+}

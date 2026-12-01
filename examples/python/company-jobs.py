@@ -1,0 +1,22 @@
+"""Get a company's jobs with the ScrapeBadger LinkedIn Scraper API.
+
+Run:  SCRAPEBADGER_API_KEY=your_key python examples/python/company-jobs.py
+Docs: https://docs.scrapebadger.com/api-reference/endpoint/linkedin/company-jobs
+"""
+
+import json
+import os
+
+import requests
+
+API_KEY = os.environ["SCRAPEBADGER_API_KEY"]
+
+company_id = "1035"
+
+response = requests.get(
+    f"https://scrapebadger.com/v1/linkedin/companies/{company_id}/jobs",
+    headers={"X-API-Key": API_KEY},
+    timeout=120,
+)
+response.raise_for_status()
+print(json.dumps(response.json(), indent=2, ensure_ascii=False))

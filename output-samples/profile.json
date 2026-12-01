@@ -1,0 +1,510 @@
+{
+  "public_id": "satyanadella",
+  "linkedin_url": "https://www.linkedin.com/in/satyanadella",
+  "access_scope": "public",
+  "name": "Satya Nadella",
+  "headline": "Chairman and CEO at Microsoft",
+  "location": "Redmond, Washington, United States",
+  "country": "US",
+  "about": "As chairman and CEO of Microsoft, I define my mission and that of my company as empowering every person and every organization on the planet to achieve more.",
+  "image": "https://media.licdn.com/dms/image/v2/C5603AQHHUuOSlRVA1w/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1579726625398?e=2147483647&v=beta&t=Rr7WT9uBM0byOij0oT_KirejIMVE4HK4r8NGIp0zjdI",
+  "cover_image": "https://media.licdn.com/dms/image/v2/D5616AQEl7GJJkVqfPQ/profile-displaybackgroundimage-shrink_200_800/B56aH7wtXUJEAQ-/0/1795225212673?e=2147483647&v=beta&t=tLoBPBbbQ23rOzjgza4kwlCn7URxYrg39_jekhxdx50",
+  "follower_count": 12367139,
+  "connection_count": "500+",
+  "badges": [
+    "Creator",
+    "Top Voice"
+  ],
+  "websites": [
+    "https://lnkd.in/gs9RC95k?trk=public_profile__posts-text",
+    "https://lnkd.in/gyEbHeUZ?trk=public_profile__posts-text",
+    "https://lnkd.in/gnE_72nm?trk=public_profile__posts-text",
+    "https://msft.it/6040xyZvI?trk=public_profile__posts-text",
+    "https://msft.it/6041xyZvL?trk=public_profile__posts-text",
+    "https://sforce.co/4C90lqk?trk=public_profile__posts-text",
+    "https://lnkd.in/gyGc-7AF?trk=public_profile__posts-text",
+    "https://lnkd.in/g5VMhy6M?trk=public_profile__posts-text",
+    "https://lnkd.in/gz4Vskfp?trk=public_profile__posts-text",
+    "https://lnkd.in/d68qGZSv?trk=public_profile__posts-text",
+    "https://lnkd.in/dTUZuB93?trk=public_profile__posts-text",
+    "https://lnkd.in/dkYJGdFb?trk=public_profile__posts-text",
+    "http://turbopuffer.com/pragmatic?trk=public_profile__posts-text",
+    "https://lnkd.in/dtKM_dGR?trk=public_profile__posts-text",
+    "http://linear.app/pragmatic?trk=public_profile__posts-text",
+    "http://workos.com?trk=public_profile__posts-text",
+    "https://lnkd.in/gnABqrFZ?trk=public_profile__posts-text",
+    "https://lnkd.in/e2CuDRAW?trk=public_profile__reactions-text"
+  ],
+  "job_titles": [
+    "Chairman and CEO",
+    "Member Board Of Trustees"
+  ],
+  "current_company": "Microsoft",
+  "current_company_url": "https://www.linkedin.com/company/microsoft",
+  "experience": [
+    {
+      "title": "Chairman and CEO",
+      "company": "Microsoft",
+      "company_url": "https://www.linkedin.com/company/microsoft",
+      "location": null,
+      "employment_type": null,
+      "description": "Microsoft\nFeb 2014\n- Present\n12 years 11 months\nGreater Seattle Area",
+      "date_range": null,
+      "duration": null,
+      "start_year": null,
+      "end_year": null,
+      "is_current": null
+    },
+    {
+      "title": "Member Board Of Trustees",
+      "company": "University of Chicago",
+      "company_url": "https://www.linkedin.com/school/uchicago/",
+      "location": null,
+      "employment_type": null,
+      "description": "University of Chicago\n2018\n- Present\n8 years",
+      "date_range": null,
+      "duration": null,
+      "start_year": 2018,
+      "end_year": null,
+      "is_current": null
+    },
+    {
+      "title": "Board Member",
+      "company": "Starbucks",
+      "company_url": "https://www.linkedin.com/company/starbucks",
+      "location": null,
+      "employment_type": null,
+      "description": "Starbucks\n2017\n2024\n7 years",
+      "date_range": null,
+      "duration": null,
+      "start_year": null,
+      "end_year": null,
+      "is_current": null
+    },
+    {
+      "title": "Chairman",
+      "company": "The Business Council U.S.",
+      "company_url": "https://www.linkedin.com/company/the-business-council-us",
+      "location": null,
+      "employment_type": null,
+      "description": "The Business Council U.S.\n2021\n2023\n2 years",
+      "date_range": null,
+      "duration": null,
+      "start_year": null,
+      "end_year": null,
+      "is_current": null
+    },
+    {
+      "title": "Board Member",
+      "company": "Fred Hutch",
+      "company_url": "https://www.linkedin.com/company/fredhutch",
+      "location": null,
+      "employment_type": null,
+      "description": "Fred Hutch\n2016\n2022\n6 years",
+      "date_range": null,
+      "duration": null,
+      "start_year": null,
+      "end_year": null,
+      "is_current": null
+    }
+  ],
+  "education": [
+    {
+      "school": "Starbucks",
+      "school_url": "https://www.linkedin.com/company/starbucks",
+      "degree": null,
+      "field_of_study": null,
+      "description": null,
+      "date_range": null,
+      "start_year": 2017,
+      "end_year": 2024
+    },
+    {
+      "school": "The Business Council U.S.",
+      "school_url": "https://www.linkedin.com/company/the-business-council-us",
+      "degree": null,
+      "field_of_study": null,
+      "description": null,
+      "date_range": null,
+      "start_year": 2021,
+      "end_year": 2023
+    },
+    {
+      "school": "Fred Hutch",
+      "school_url": "https://www.linkedin.com/company/fredhutch",
+      "degree": null,
+      "field_of_study": null,
+      "description": null,
+      "date_range": null,
+      "start_year": 2016,
+      "end_year": 2022
+    },
+    {
+      "school": "The University of Chicago Booth School of Business",
+      "school_url": "https://www.linkedin.com/school/universityofchicagoboothschoolofbusiness/",
+      "degree": null,
+      "field_of_study": null,
+      "description": null,
+      "date_range": "1994 - 1996",
+      "start_year": 1994,
+      "end_year": 1996
+    },
+    {
+      "school": "Manipal Institute of Technology, Manipal",
+      "school_url": "https://in.linkedin.com/school/manipal-institute-of-technology/",
+      "degree": "Bachelor’s Degree",
+      "field_of_study": "Electrical Engineering",
+      "description": null,
+      "date_range": null,
+      "start_year": null,
+      "end_year": null
+    },
+    {
+      "school": "University of Wisconsin-Milwaukee",
+      "school_url": "https://www.linkedin.com/school/uwmilwaukee/",
+      "degree": "Master’s Degree",
+      "field_of_study": "Computer Science",
+      "description": null,
+      "date_range": null,
+      "start_year": null,
+      "end_year": null
+    }
+  ],
+  "languages": [],
+  "language_details": [],
+  "awards": [],
+  "award_details": [],
+  "volunteering": [],
+  "recommendations": [],
+  "instructor_courses": [
+    {
+      "title": "Satya Nadella and Rishi Sunak on What Comes Next for AI",
+      "url": "https://www.linkedin.com/learning/satya-nadella-and-rishi-sunak-on-what-comes-next-for-ai",
+      "instructor": "Satya Nadella",
+      "duration": "32m",
+      "viewers": "9,789 viewers"
+    }
+  ],
+  "recent_posts": [
+    {
+      "type": "social",
+      "url": "https://www.linkedin.com/posts/satyanadella_outcome-per-dollar-is-the-frontier-were-activity-7530839822152708096--HqS",
+      "title": null,
+      "text": "Outcome per dollar is the frontier. We’re advancing it at every layer: FLOPs-efficient pretraining (MAI Base 2 - https://lnkd.in/gs9RC95k), long RL climbs (Rocket - https://lnkd.in/gyEbHeUZ), and token-efficient models (7 new MAI models announced last week - https://lnkd.in/gnE_72nm). All driving better economics for our customers.\n\nBy building models and products together, we can keep hill-climbing and building models that deliver real-world tasks and passing the gains directly to customers, while staying open to every frontier model.",
+      "published_at": "2026-11-24T03:48:49.838Z",
+      "like_count": 4689,
+      "comment_count": null,
+      "author_name": "Satya Nadella",
+      "author_url": "https://www.linkedin.com/in/satyanadella"
+    },
+    {
+      "type": "social",
+      "url": "https://www.linkedin.com/posts/satyanadella_bringing-salesforce-to-copilot-as-we-build-activity-7528885100705402880-rPKD",
+      "title": null,
+      "text": "Bringing Salesforce to Copilot as we build Copilot as the OS for work!",
+      "published_at": "2026-11-18T18:21:27.927Z",
+      "like_count": 4327,
+      "comment_count": null,
+      "author_name": "Satya Nadella",
+      "author_url": "https://www.linkedin.com/in/satyanadella"
+    },
+    {
+      "type": "social",
+      "url": "https://www.linkedin.com/posts/satyanadella_highlights-from-my-opening-of-the-ignite-activity-7528647007431720960-KV0i",
+      "title": null,
+      "text": "Highlights from my opening of the Ignite keynote this morning on how we’re building a frontier ecosystem to turn advances in AI into real-world impact.",
+      "published_at": "2026-11-18T02:35:22.068Z",
+      "like_count": 7561,
+      "comment_count": null,
+      "author_name": "Satya Nadella",
+      "author_url": "https://www.linkedin.com/in/satyanadella"
+    },
+    {
+      "type": "social",
+      "url": "https://www.linkedin.com/posts/satyanadella_our-ambition-with-everything-we-are-announcing-activity-7528555595000545281-3EcZ",
+      "title": null,
+      "text": "Our ambition with everything we are announcing at Ignite today is to parlay technological advances into real outcomes and new points of leverage for people, organizations, and society at large.\n\nJust a few of the things we’re announcing:\n\nCopilot Workspaces. The time has come to move beyond single-player AI to a world where people and their agents work together, with shared context, towards a common goal. That's Copilot Workspaces. \n\nNew models. For us, it's about mapping intelligence to a given task, with the best economics. This is something we can uniquely do in the context of real-world tasks by tuning our products, harness, tools, and the model system end to end.\n \nToday, we're announcing Microsoft-Decision 1.1 (now GA), Code 2 (at the cost-performance frontier for enterprise coding), and Cyber 2 Flash (outperforming frontier models on security tasks at a fraction of the cost). \n\nAnd, of course, we have all the most popular closed and open weight models in Foundry too. We are very excited to bring OpenAI's GPT-6.2 to Foundry.\n \nAnd we are announcing that Meta's latest models are all coming to Foundry, as well!\n\nAgent 365 Business Analytics. You can think of this as your ERP system for AI, helping organizations connect spend to business value and continuously optimize their return on intelligence. \n\nMicrosoft Perception. Now GA, it brings together teams of red, blue, and green agents to deliver security outcomes at machine speed, with you always in control.\n\nMicrosoft AI Transparency Initiative. We're working with 40+ organizations to establish open standards for AI that is accountable, independently verifiable, and safe by design. \n\nHorizonDB. Our distributed PostgreSQL database is now GA in Azure, delivering up to 8X the performance of self-managed Postgres.\n \nAnd by bringing HorizonDB into Fabric, agents will be able to reason over live transactions alongside petabytes of historical data in real time.\n\nFinally, we are also rearchitecting the core compute, storage, and networking primitives in Azure to execute, connect, and share context at agent scale. \n\nPlus, we announced new partnerships and shared work we are doing with customers in every industry sector, including Alaska Airlines, AT&T, BlackRock, BNY, Chevron, Epic, Publicis Groupe, Salesforce, Unilever, and more.\n\nUltimately, the key imperatives for us are to ensure human ambition, a firm's control of its own intelligence, and trust in technology that gets broadly diffused is maintained.\n \nThis is the promise of a frontier ecosystem. Read more: https://lnkd.in/gyGc-7AF",
+      "published_at": "2026-11-17T20:32:07.646Z",
+      "like_count": 8425,
+      "comment_count": null,
+      "author_name": "Satya Nadella",
+      "author_url": "https://www.linkedin.com/in/satyanadella"
+    },
+    {
+      "type": "social",
+      "url": "https://www.linkedin.com/posts/satyanadella_looking-forward-to-ignite-kicking-off-today-activity-7528474651702972416-Ct3F",
+      "title": null,
+      "text": "Looking forward to Ignite, kicking off today at 10am PST! Hope you’ll join us live. \nhttps://lnkd.in/gz4Vskfp",
+      "published_at": "2026-11-17T15:10:29.260Z",
+      "like_count": 8318,
+      "comment_count": null,
+      "author_name": "Satya Nadella",
+      "author_url": "https://www.linkedin.com/in/satyanadella"
+    }
+  ],
+  "recent_articles": [
+    {
+      "type": "article",
+      "url": "https://www.linkedin.com/pulse/my-annual-letter-building-frontier-ecosystem-satya-nadella-iujec",
+      "title": "My annual letter: Building the frontier ecosystem",
+      "text": null,
+      "published_at": "2026-10-21T20:41:14.000+00:00",
+      "like_count": 8495,
+      "comment_count": null,
+      "author_name": "Satya Nadella",
+      "author_url": "https://www.linkedin.com/in/satyanadella"
+    },
+    {
+      "type": "article",
+      "url": "https://www.linkedin.com/pulse/infinite-saas-factory-satya-nadella-1vwte",
+      "title": "The Infinite SaaS Factory",
+      "text": null,
+      "published_at": "2026-10-08T15:14:03.000+00:00",
+      "like_count": 4739,
+      "comment_count": null,
+      "author_name": "Satya Nadella",
+      "author_url": "https://www.linkedin.com/in/satyanadella"
+    },
+    {
+      "type": "article",
+      "url": "https://www.linkedin.com/pulse/how-do-we-build-frontier-intelligence-ecosystem-satya-nadella-73jhc",
+      "title": "How do we build a frontier intelligence ecosystem?",
+      "text": null,
+      "published_at": "2026-06-02T19:41:31.000+00:00",
+      "like_count": 2543,
+      "comment_count": null,
+      "author_name": "Satya Nadella",
+      "author_url": "https://www.linkedin.com/in/satyanadella"
+    },
+    {
+      "type": "article",
+      "url": "https://www.linkedin.com/pulse/positive-sum-future-satya-nadella-bjs7c",
+      "title": "A Positive-Sum Future",
+      "text": null,
+      "published_at": "2025-11-15T18:09:30.000+00:00",
+      "like_count": 7306,
+      "comment_count": null,
+      "author_name": "Satya Nadella",
+      "author_url": "https://www.linkedin.com/in/satyanadella"
+    },
+    {
+      "type": "article",
+      "url": "https://www.linkedin.com/pulse/my-annual-letter-thinking-decades-executing-quarters-satya-nadella-7orpc",
+      "title": "My annual letter: Thinking in decades, executing in quarters",
+      "text": null,
+      "published_at": "2025-10-21T20:35:00.000+00:00",
+      "like_count": 6324,
+      "comment_count": null,
+      "author_name": "Satya Nadella",
+      "author_url": "https://www.linkedin.com/in/satyanadella"
+    },
+    {
+      "type": "article",
+      "url": "https://www.linkedin.com/pulse/meet-5-copilot-agents-from-our-partners-changing-how-work-nadella-mzrsc",
+      "title": "Meet 5 Copilot agents from our partners changing how work gets done",
+      "text": null,
+      "published_at": "2025-10-12T20:52:59.000+00:00",
+      "like_count": 5667,
+      "comment_count": null,
+      "author_name": "Satya Nadella",
+      "author_url": "https://www.linkedin.com/in/satyanadella"
+    },
+    {
+      "type": "article",
+      "url": "https://www.linkedin.com/pulse/all-my-favorite-m365-copilot-agents-right-now-satya-nadella-jb9nc",
+      "title": "All my favorite M365 Copilot agents (right now)",
+      "text": null,
+      "published_at": "2025-10-04T19:13:10.000+00:00",
+      "like_count": 1480,
+      "comment_count": null,
+      "author_name": "Satya Nadella",
+      "author_url": "https://www.linkedin.com/in/satyanadella"
+    },
+    {
+      "type": "article",
+      "url": "https://www.linkedin.com/pulse/5-prompts-supercharge-your-everyday-workflow-satya-nadella-ryv5c",
+      "title": "5 prompts to supercharge your everyday workflow",
+      "text": null,
+      "published_at": "2025-08-27T19:37:33.000+00:00",
+      "like_count": 11058,
+      "comment_count": null,
+      "author_name": "Satya Nadella",
+      "author_url": "https://www.linkedin.com/in/satyanadella"
+    },
+    {
+      "type": "article",
+      "url": "https://www.linkedin.com/pulse/delivering-3-trusted-platforms-ai-age-satya-nadella-uijzc",
+      "title": "Delivering 3 trusted platforms for the AI age",
+      "text": null,
+      "published_at": "2024-11-20T00:37:41.000+00:00",
+      "like_count": 6627,
+      "comment_count": null,
+      "author_name": "Satya Nadella",
+      "author_url": "https://www.linkedin.com/in/satyanadella"
+    },
+    {
+      "type": "article",
+      "url": "https://www.linkedin.com/pulse/my-annual-letter-relevance-reinvention-satya-nadella-v91xc",
+      "title": "My annual letter: Relevance and reinvention",
+      "text": null,
+      "published_at": "2024-10-24T21:07:04.000+00:00",
+      "like_count": 4790,
+      "comment_count": null,
+      "author_name": "Satya Nadella",
+      "author_url": "https://www.linkedin.com/in/satyanadella"
+    }
+  ],
+  "similar_profiles": [
+    {
+      "name": "Tony Bates",
+      "headline": null,
+      "url": "https://www.linkedin.com/in/tony-bates-679227a5",
+      "follower_count": null,
+      "location": null
+    },
+    {
+      "name": "Charles Phillips",
+      "headline": null,
+      "url": "https://www.linkedin.com/in/charlesphillips1",
+      "follower_count": null,
+      "location": null
+    },
+    {
+      "name": "Neil Barua",
+      "headline": null,
+      "url": "https://www.linkedin.com/in/neilbarua",
+      "follower_count": null,
+      "location": null
+    },
+    {
+      "name": "Jack Mulloy",
+      "headline": null,
+      "url": "https://www.linkedin.com/in/jackmulloy",
+      "follower_count": null,
+      "location": null
+    },
+    {
+      "name": "Rick Faulk",
+      "headline": null,
+      "url": "https://www.linkedin.com/in/rickfaulk",
+      "follower_count": null,
+      "location": null
+    },
+    {
+      "name": "Toufi Saliba",
+      "headline": null,
+      "url": "https://www.linkedin.com/in/toufisaliba",
+      "follower_count": null,
+      "location": null
+    },
+    {
+      "name": "Dheeraj Pandey",
+      "headline": null,
+      "url": "https://www.linkedin.com/in/dpandey",
+      "follower_count": null,
+      "location": null
+    },
+    {
+      "name": "Ralph Dangelmaier",
+      "headline": null,
+      "url": "https://www.linkedin.com/in/ralphdangelmaier",
+      "follower_count": null,
+      "location": null
+    },
+    {
+      "name": "Linda Findley",
+      "headline": null,
+      "url": "https://www.linkedin.com/in/linda-findley",
+      "follower_count": null,
+      "location": null
+    },
+    {
+      "name": "Michael Jones",
+      "headline": null,
+      "url": "https://www.linkedin.com/in/mjones",
+      "follower_count": null,
+      "location": null
+    },
+    {
+      "name": "Marc Chesley",
+      "headline": null,
+      "url": "https://www.linkedin.com/in/marcchesley",
+      "follower_count": null,
+      "location": null
+    },
+    {
+      "name": "Denys Zhadanov",
+      "headline": null,
+      "url": "https://uk.linkedin.com/in/denzhadanov",
+      "follower_count": null,
+      "location": null
+    },
+    {
+      "name": "Roberto Medrano",
+      "headline": null,
+      "url": "https://www.linkedin.com/in/robertomedrano",
+      "follower_count": null,
+      "location": null
+    },
+    {
+      "name": "Joe Zawadzki",
+      "headline": null,
+      "url": "https://www.linkedin.com/in/jzawadzki",
+      "follower_count": null,
+      "location": null
+    },
+    {
+      "name": "Christian Barbosa",
+      "headline": null,
+      "url": "https://www.linkedin.com/in/christianbarbosa",
+      "follower_count": null,
+      "location": null
+    },
+    {
+      "name": "Elissa Murphy",
+      "headline": null,
+      "url": "https://www.linkedin.com/in/elissam",
+      "follower_count": null,
+      "location": null
+    },
+    {
+      "name": "Tom Eacobacci",
+      "headline": null,
+      "url": "https://www.linkedin.com/in/tomeacobacci",
+      "follower_count": null,
+      "location": null
+    },
+    {
+      "name": "Aaron Martin",
+      "headline": null,
+      "url": "https://www.linkedin.com/in/aaronmartinfc",
+      "follower_count": null,
+      "location": null
+    },
+    {
+      "name": "Neha Parikh",
+      "headline": null,
+      "url": "https://www.linkedin.com/in/nehaparikh",
+      "follower_count": null,
+      "location": null
+    },
+    {
+      "name": "David Pakman",
+      "headline": null,
+      "url": "https://www.linkedin.com/in/dpakman",
+      "follower_count": null,
+      "location": null
+    }
+  ],
+  "skills": [],
+  "certifications": [],
+  "honors": [],
+  "publications": [],
+  "projects": [],
+  "courses": [],
+  "organizations": [],
+  "patents": [],
+  "test_scores": [],
+  "counts": {},
+  "partial_sections": []
+}
