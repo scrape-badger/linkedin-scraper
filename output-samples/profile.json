@@ -9,7 +9,7 @@
   "about": "As chairman and CEO of Microsoft, I define my mission and that of my company as empowering every person and every organization on the planet to achieve more.",
   "image": "https://media.licdn.com/dms/image/v2/C5603AQHHUuOSlRVA1w/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1579726625398?e=2147483647&v=beta&t=Rr7WT9uBM0byOij0oT_KirejIMVE4HK4r8NGIp0zjdI",
   "cover_image": "https://media.licdn.com/dms/image/v2/D5616AQEl7GJJkVqfPQ/profile-displaybackgroundimage-shrink_200_800/B56aH7wtXUJEAQ-/0/1795225212673?e=2147483647&v=beta&t=tLoBPBbbQ23rOzjgza4kwlCn7URxYrg39_jekhxdx50",
-  "follower_count": 12367139,
+  "follower_count": 12367413,
   "connection_count": "500+",
   "badges": [
     "Creator",
@@ -31,9 +31,7 @@
     "http://turbopuffer.com/pragmatic?trk=public_profile__posts-text",
     "https://lnkd.in/dtKM_dGR?trk=public_profile__posts-text",
     "http://linear.app/pragmatic?trk=public_profile__posts-text",
-    "http://workos.com?trk=public_profile__posts-text",
-    "https://lnkd.in/gnABqrFZ?trk=public_profile__posts-text",
-    "https://lnkd.in/e2CuDRAW?trk=public_profile__reactions-text"
+    "http://workos.com?trk=public_profile__posts-text"
   ],
   "job_titles": [
     "Chairman and CEO",
@@ -188,11 +186,22 @@
   "recent_posts": [
     {
       "type": "social",
+      "url": "https://www.linkedin.com/posts/satyanadella_grateful-for-all-warren-taught-us-keep-learning-activity-7533672722250301440-xOLp",
+      "title": null,
+      "text": "Grateful for all Warren taught us! Keep learning, think for the long term, and use what you have to make a difference for others.\n\nMy thoughts are with his family and friends, and the entire community.",
+      "published_at": "2026-12-01T23:25:45.854Z",
+      "like_count": 4021,
+      "comment_count": null,
+      "author_name": "Satya Nadella",
+      "author_url": "https://www.linkedin.com/in/satyanadella"
+    },
+    {
+      "type": "social",
       "url": "https://www.linkedin.com/posts/satyanadella_outcome-per-dollar-is-the-frontier-were-activity-7530839822152708096--HqS",
       "title": null,
       "text": "Outcome per dollar is the frontier. We’re advancing it at every layer: FLOPs-efficient pretraining (MAI Base 2 - https://lnkd.in/gs9RC95k), long RL climbs (Rocket - https://lnkd.in/gyEbHeUZ), and token-efficient models (7 new MAI models announced last week - https://lnkd.in/gnE_72nm). All driving better economics for our customers.\n\nBy building models and products together, we can keep hill-climbing and building models that deliver real-world tasks and passing the gains directly to customers, while staying open to every frontier model.",
       "published_at": "2026-11-24T03:48:49.838Z",
-      "like_count": 4689,
+      "like_count": 4690,
       "comment_count": null,
       "author_name": "Satya Nadella",
       "author_url": "https://www.linkedin.com/in/satyanadella"
@@ -214,7 +223,7 @@
       "title": null,
       "text": "Highlights from my opening of the Ignite keynote this morning on how we’re building a frontier ecosystem to turn advances in AI into real-world impact.",
       "published_at": "2026-11-18T02:35:22.068Z",
-      "like_count": 7561,
+      "like_count": 7562,
       "comment_count": null,
       "author_name": "Satya Nadella",
       "author_url": "https://www.linkedin.com/in/satyanadella"
@@ -225,7 +234,7 @@
       "title": null,
       "text": "Our ambition with everything we are announcing at Ignite today is to parlay technological advances into real outcomes and new points of leverage for people, organizations, and society at large.\n\nJust a few of the things we’re announcing:\n\nCopilot Workspaces. The time has come to move beyond single-player AI to a world where people and their agents work together, with shared context, towards a common goal. That's Copilot Workspaces. \n\nNew models. For us, it's about mapping intelligence to a given task, with the best economics. This is something we can uniquely do in the context of real-world tasks by tuning our products, harness, tools, and the model system end to end.\n \nToday, we're announcing Microsoft-Decision 1.1 (now GA), Code 2 (at the cost-performance frontier for enterprise coding), and Cyber 2 Flash (outperforming frontier models on security tasks at a fraction of the cost). \n\nAnd, of course, we have all the most popular closed and open weight models in Foundry too. We are very excited to bring OpenAI's GPT-6.2 to Foundry.\n \nAnd we are announcing that Meta's latest models are all coming to Foundry, as well!\n\nAgent 365 Business Analytics. You can think of this as your ERP system for AI, helping organizations connect spend to business value and continuously optimize their return on intelligence. \n\nMicrosoft Perception. Now GA, it brings together teams of red, blue, and green agents to deliver security outcomes at machine speed, with you always in control.\n\nMicrosoft AI Transparency Initiative. We're working with 40+ organizations to establish open standards for AI that is accountable, independently verifiable, and safe by design. \n\nHorizonDB. Our distributed PostgreSQL database is now GA in Azure, delivering up to 8X the performance of self-managed Postgres.\n \nAnd by bringing HorizonDB into Fabric, agents will be able to reason over live transactions alongside petabytes of historical data in real time.\n\nFinally, we are also rearchitecting the core compute, storage, and networking primitives in Azure to execute, connect, and share context at agent scale. \n\nPlus, we announced new partnerships and shared work we are doing with customers in every industry sector, including Alaska Airlines, AT&T, BlackRock, BNY, Chevron, Epic, Publicis Groupe, Salesforce, Unilever, and more.\n\nUltimately, the key imperatives for us are to ensure human ambition, a firm's control of its own intelligence, and trust in technology that gets broadly diffused is maintained.\n \nThis is the promise of a frontier ecosystem. Read more: https://lnkd.in/gyGc-7AF",
       "published_at": "2026-11-17T20:32:07.646Z",
-      "like_count": 8425,
+      "like_count": 8426,
       "comment_count": null,
       "author_name": "Satya Nadella",
       "author_url": "https://www.linkedin.com/in/satyanadella"
@@ -260,7 +269,7 @@
       "title": "The Infinite SaaS Factory",
       "text": null,
       "published_at": "2026-10-08T15:14:03.000+00:00",
-      "like_count": 4739,
+      "like_count": 4738,
       "comment_count": null,
       "author_name": "Satya Nadella",
       "author_url": "https://www.linkedin.com/in/satyanadella"

@@ -25,7 +25,7 @@
       "posted_relative": "6 days ago",
       "is_new": false,
       "benefits": [
-        "Actively Hiring\n             +1 benefits"
+        "Actively Hiring"
       ]
     },
     {
@@ -67,8 +67,8 @@
       "company_logo": "https://media.licdn.com/dms/image/v2/C560BAQGR7EJbdyLRSA/company-logo_100_100/company-logo_100_100/0/1636639712793/naval_nuclear_laboratory_bmpc__logo?e=2147483647&v=beta&t=oES890zx7df-mT4kkUvU2h71RSgRCyKwvDBHMLIvKno",
       "location": "Niskayuna, NY",
       "posted_at": "2026-11-30",
-      "posted_relative": "21 hours ago",
-      "is_new": true,
+      "posted_relative": "1 day ago",
+      "is_new": false,
       "benefits": []
     },
     {
@@ -85,6 +85,19 @@
       "benefits": [
         "Actively Hiring"
       ]
+    },
+    {
+      "job_id": "4491787841",
+      "title": "Senior Data Engineer",
+      "job_url": "https://www.linkedin.com/jobs/view/senior-data-engineer-at-eliseai-4491787841",
+      "company": "EliseAI",
+      "company_url": "https://www.linkedin.com/company/eliseai",
+      "company_logo": "https://media.licdn.com/dms/image/v2/D4D0BAQF0qU1drRa6GQ/company-logo_100_100/B4DZamAQASHQAQ-/0/1746541805967/eliseai_logo?e=2147483647&v=beta&t=Jmybn44H_2QJ2ErlvdUiSOlPi2kS_mSCm4RDogsVFSQ",
+      "location": "New York, NY",
+      "posted_at": "2026-12-01",
+      "posted_relative": "3 hours ago",
+      "is_new": true,
+      "benefits": []
     },
     {
       "job_id": "4493446685",
@@ -110,8 +123,8 @@
       "company_logo": "https://media.licdn.com/dms/image/v2/C560BAQF_EHZb1Bqrrw/company-logo_100_100/company-logo_100_100/0/1656863156303/aaanortheast_logo?e=2147483647&v=beta&t=fRPqoKBaaHHG4MQsioB8ONjsB7Lr5CUaXnAia4a-vAE",
       "location": "Garden City, NY",
       "posted_at": "2026-11-30",
-      "posted_relative": "21 hours ago",
-      "is_new": true,
+      "posted_relative": "1 day ago",
+      "is_new": false,
       "benefits": []
     },
     {
@@ -126,26 +139,11 @@
       "posted_relative": "6 days ago",
       "is_new": false,
       "benefits": []
-    },
-    {
-      "job_id": "4478459916",
-      "title": "Data Engineer 2",
-      "job_url": "https://www.linkedin.com/jobs/view/data-engineer-2-at-the-farmer-s-dog-4478459916",
-      "company": "The Farmer's Dog",
-      "company_url": "https://www.linkedin.com/company/the-farmer's-dog",
-      "company_logo": "https://media.licdn.com/dms/image/v2/C560BAQHfoSTdF25S7w/company-logo_100_100/company-logo_100_100/0/1654720963053/the_farmers_dog_logo?e=2147483647&v=beta&t=i_IptI9BqeH-_52R58iIXwhcDj3n5Jx9Z3wQWZfZB5E",
-      "location": "New York, NY",
-      "posted_at": "2026-11-27",
-      "posted_relative": "4 days ago",
-      "is_new": false,
-      "benefits": [
-        "Actively Hiring"
-      ]
     }
   ],
   "meta": {
     "result_count": 10,
     "start": 0,
-    "has_more": false
+    "has_more": true
   }
 }

@@ -372,7 +372,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/post.mjs) · [cURL](examples/curl/post.sh) · [Output sample](output-samples/post.json) (6 KB)
+[Node.js](examples/nodejs/post.mjs) · [cURL](examples/curl/post.sh) · [Output sample](output-samples/post.json) (5 KB)
 
 ### Get a LinkedIn Learning course
 
@@ -472,14 +472,14 @@ A real response from `GET /v1/linkedin/jobs/search`, trimmed to the first items 
       "posted_relative": "6 days ago",
       "is_new": false,
       "benefits": [
-        "Actively Hiring\n             +1 benefits"
+        "Actively Hiring"
       ]
     }
   ],
   "meta": {
     "result_count": 10,
     "start": 0,
-    "has_more": false
+    "has_more": true
   }
 }
 ```
